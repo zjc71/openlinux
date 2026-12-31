@@ -1,0 +1,4 @@
+NAME="OpenLinux guest"
+ID=openlinux
+PRETTY_NAME="OpenLinux guest (Linux userland on Android)"
+VERSION_ID="1.0"

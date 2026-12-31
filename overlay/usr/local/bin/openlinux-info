@@ -1,0 +1,15 @@
+#!/bin/sh
+# Prints a short summary of the running Linux container.
+echo "OpenLinux guest  (PRoot on Android, aarch64)"
+echo "-----------------------------------------------"
+[ -r /etc/os-release ] && . /etc/os-release && echo "Distribution : ${PRETTY_NAME:-$NAME $VERSION}"
+echo "Kernel       : $(uname -srm)"
+echo "Machine      : $(uname -m)"
+echo "User         : $(id -un 2>/dev/null || echo root) (uid $(id -u 2>/dev/null || echo 0))"
+echo "Home         : $HOME"
+echo "Shell        : ${SHELL:-/bin/sh}"
+echo "Shared files : /sdcard  (Android: Android/data/org.openlinux.app/files)"
+echo "Start a desktop in the OpenLinux app: Desktop -> Install desktop components."
+echo
+echo "Memory / storage as the Android kernel reports them:"
+df -h / /tmp /sdcard 2>/dev/null

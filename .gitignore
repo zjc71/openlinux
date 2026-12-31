@@ -1,0 +1,8 @@
+# Build output and local tooling
+build/
+local.properties
+local.env
+.gradle/
+.kotlin/
+*.iml
+.idea/

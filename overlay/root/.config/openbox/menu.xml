@@ -1,0 +1,21 @@
+<openbox_menu xmlns="http://openbox.org/3.4/menu">
+    <menu id="root-menu" label="Openbox">
+        <item label="Xterm (terminal)">
+            <action name="Execute">
+                <command>xterm -fa "DejaVu Sans Mono" -fs 11</command>
+            </action>
+        </item>
+        <item label="Xterm large">
+            <action name="Execute">
+                <command>xterm -fa "DejaVu Sans Mono" -fs 16</command>
+            </action>
+        </item>
+        <separator/>
+        <item label="Restart window manager">
+            <action name="Restart"/>
+        </item>
+        <item label="Exit desktop">
+            <action name="Exit"/>
+        </item>
+    </menu>
+</openbox_menu>

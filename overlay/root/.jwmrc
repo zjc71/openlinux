@@ -1,0 +1,36 @@
+<JWM>
+    <Desktops count="1">
+        <Background type="solid">#1e1e2e</Background>
+    </Desktops>
+    <RootMenu onroot="1" height="30" labeled="false">
+        <Program icon="xterm" label="Xterm (terminal)">xterm -fa "DejaVu Sans Mono" -fs 11</Program>
+        <Program icon="xterm" label="Xterm large">xterm -fa "DejaVu Sans Mono" -fs 16</Program>
+        <Menu icon="folder" label="Open a folder in xterm">
+            <Program label="/root">xterm -fa "DejaVu Sans Mono" -fs 11 -e sh -lc 'cd /root; exec bash'</Program>
+            <Program label="/sdcard (shared folder)">xterm -fa "DejaVu Sans Mono" -fs 11 -e sh -lc 'cd /sdcard; exec bash'</Program>
+            <Program label="/tmp">xterm -fa "DejaVu Sans Mono" -fs 11 -e sh -lc 'cd /tmp; exec bash'</Program>
+        </Menu>
+        <Separator/>
+        <Restart label="Restart window manager" icon="reload"/>
+        <Exit label="Exit desktop" icon="exit"/>
+    </RootMenu>
+    <Tray x="0" y="-1" height="32" autohide="off" border="0">
+        <TrayButton icon="xterm" label="Menu">root:1</TrayButton>
+        <Spacer width="6"/>
+        <TaskList maxwidth="320"/>
+        <Dock/>
+        <Clock format="%H:%M"/>
+    </Tray>
+    <WindowStyle decorations="flat">
+        <Active>
+            <TitleForeground>#ffffff</TitleForeground>
+            <TitleBackground>#313244</TitleBackground>
+            <Border>#45475a</Border>
+        </Active>
+        <Inactive>
+            <TitleForeground>#a6adc8</TitleForeground>
+            <TitleBackground>#181825</TitleBackground>
+            <Border>#313244</Border>
+        </Inactive>
+    </WindowStyle>
+</JWM>
